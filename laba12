@@ -1,0 +1,13 @@
+students = [
+    {"name": "Alice", "grades": [4, 5, 3]},
+    {"name": "Bob", "grades": [5, 5, 4, 5]},
+    {"name": "Charlie", "grades": [3, 4]},
+    {"name": "Diana", "grades": [5, 4, 4, 3, 5]},
+]
+
+result = {
+    student["name"]: round(sum(student["grades"]) / len(student["grades"]), 1)
+    for student in students
+}
+
+print(result)
